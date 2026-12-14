@@ -565,7 +565,7 @@
             rH3.textContent = 'RoCla VPN';
             var rVer = document.createElement('span');
             rVer.className = 'cr-ver';
-            rVer.textContent = 'v0.64.21 · Engine 2';
+            rVer.textContent = 'Android v0.64.21 · Windows v0.1.1';
             rNameRow.appendChild(rH3);
             rNameRow.appendChild(rVer);
             var rBadge = document.createElement('span');
@@ -577,7 +577,7 @@
             rHead.appendChild(rMain);
             roclaCard.appendChild(rHead);
             var rDesc = document.createElement('p');
-            rDesc.textContent = 'Nuestra aplicación oficial para Android: entre con su cuenta y conéctese. Sus llaves, su saldo y sus planes ya están dentro; no hay que copiar enlaces ni importar configuraciones.';
+            rDesc.textContent = 'Nuestra aplicación oficial para Android y Windows: entre con su cuenta y conéctese. Sus llaves, su saldo y sus planes ya están dentro; no hay que copiar enlaces ni importar configuraciones.';
             roclaCard.appendChild(rDesc);
             var rPr = document.createElement('div');
             rPr.className = 'cr-protos';
@@ -603,9 +603,17 @@
             rMainDl.href = rocApkUrl();
             rMainDl.appendChild(icon('hgi-download-01'));
             var rMt = document.createElement('span');
-            rMt.textContent = 'Descargar para Android';
+            rMt.textContent = 'Descargar para Android · v0.64.21';
             rMainDl.appendChild(rMt);
             roclaCard.appendChild(rMainDl);
+            var rWinDl = document.createElement('a');
+            rWinDl.className = 'cr-main-dl';
+            rWinDl.href = 'https://panel.roclahy.com/descargar/app/rocla-vpn-0.1.1-windows-x64-setup.exe';
+            rWinDl.appendChild(icon('hgi-download-01'));
+            var rWt = document.createElement('span');
+            rWt.textContent = 'Descargar para Windows · v0.1.1';
+            rWinDl.appendChild(rWt);
+            roclaCard.appendChild(rWinDl);
             if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
                 navigator.userAgentData.getHighEntropyValues(['architecture', 'bitness']).then(function (v) {
                     var a = (v.architecture || '').toLowerCase();
@@ -624,7 +632,7 @@
             roclaCard.appendChild(rMore);
             var rDl = document.createElement('p');
             rDl.className = 'cr-downloads cr-hidden';
-            [['Android · arm64', ROC_APK.arm64], ['Android · armv7', ROC_APK.armv7], ['Android · x86_64', ROC_APK.x86_64]].forEach(function (pair) {
+            [['Android · arm64', ROC_APK.arm64], ['Android · armv7', ROC_APK.armv7], ['Android · x86_64', ROC_APK.x86_64], ['Windows · x64 v0.1.1', 'https://panel.roclahy.com/descargar/app/rocla-vpn-0.1.1-windows-x64-setup.exe']].forEach(function (pair) {
                 var a = document.createElement('a');
                 a.className = 'cr-pill';
                 a.href = pair[1];
@@ -642,7 +650,7 @@
              ['\u2705', 'Todos los protocolos incluidos: VLESS, Hysteria2, WireGuard y Shadowsocks.'],
              ['\u2705', 'Escudo, RoCla+ y Modo Ghost integrados, según su plan.'],
              ['\u2705', 'Evasión automática: si una ruta deja de responder, la app busca otra salida.'],
-             ['\u274c', 'Solo para Android: en iPhone y en computadora siga usando las demás opciones de esta guía.']
+             ['\u274c', 'En Windows puede aparecer el aviso de SmartScreen al instalar: pulse «Más información» y luego «Ejecutar de todas formas». En iPhone y Mac siga usando las demás opciones de esta guía.']
             ].forEach(function (pair) {
                 var p = document.createElement('p');
                 p.className = 'cr-row';
