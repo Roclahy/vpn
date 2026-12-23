@@ -565,7 +565,7 @@
             rH3.textContent = 'RoCla VPN';
             var rVer = document.createElement('span');
             rVer.className = 'cr-ver';
-            rVer.textContent = 'Android v0.64.24 · Windows v0.1.6';
+            rVer.textContent = 'Android v0.64.27 · Windows v0.1.6';
             rNameRow.appendChild(rH3);
             rNameRow.appendChild(rVer);
             var rBadge = document.createElement('span');
@@ -588,9 +588,9 @@
             });
             roclaCard.appendChild(rPr);
             var ROC_APK = {
-                arm64: 'https://panel.roclahy.com/descargar/app/rocla-vpn-0.64.24-arm64.apk',
-                armv7: 'https://panel.roclahy.com/descargar/app/rocla-vpn-0.64.24-armv7.apk',
-                x86_64: 'https://panel.roclahy.com/descargar/app/rocla-vpn-0.64.24-x86_64.apk'
+                arm64: 'https://panel.roclahy.com/descargar/app/rocla-vpn-0.64.27-arm64.apk',
+                armv7: 'https://panel.roclahy.com/descargar/app/rocla-vpn-0.64.27-armv7.apk',
+                x86_64: 'https://panel.roclahy.com/descargar/app/rocla-vpn-0.64.27-x86_64.apk'
             };
             function rocApkUrl() {
                 var ua = (navigator.userAgent || '').toLowerCase();
@@ -603,7 +603,7 @@
             rMainDl.href = rocApkUrl();
             rMainDl.appendChild(icon('hgi-download-01'));
             var rMt = document.createElement('span');
-            rMt.textContent = 'Descargar para Android · v0.64.24';
+            rMt.textContent = 'Descargar para Android · v0.64.27';
             rMainDl.appendChild(rMt);
             roclaCard.appendChild(rMainDl);
             var rWinDl = document.createElement('a');
